@@ -4,4 +4,5 @@
 
 ### References
 **[[API Reference|API Reference]]**
-**[[Sound Format|Sound Format]]**
+
+**[[Sound Formatting|Sound Formatting]]**
